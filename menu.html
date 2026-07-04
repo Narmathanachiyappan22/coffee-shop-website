@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="menu.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+</head>
+<body>
+    <section id="top">
+       <h1>Our Menu</h1>
+       <h4>Choose your Favorite Coffee</h4>
+       <input type="search" id="searchbar" placeholder="Search your Favorite.. ">
+    </section>
+    <section id="menus" style="background-color: beige;">
+    <div class="container px-5">
+        <div class="row">
+            <div class="col-lg-6 mx-4 my-3" id="card"  data-name="Latte">
+                <img src="./images/latte.jpg" alt="latte" height="270px"width="330px" style="padding: 30px;">
+                <h3 style="text-align: center;font-size: 30px;font-weight: bold;color: rgb(69, 13, 13);">Latte - $3.50</h3>
+                <button onclick="addtocart()" style="height: 40px;width: 230px;background-color:rgb(69, 13, 13);position: relative;left: 50px;top: 10px;color: beige;">Add to Cart</button>
+            </div>
+            <div class="col-lg-6 mx-4 my-3" id="card"  data-name="Espresso">
+                 <img src="./images/espresso.jpg" alt="espresso" height="270px"width="330px" style="padding: 30px;">
+                 <h3 style="text-align: center;font-size: 30px;font-weight: bold;color: rgb(69, 13, 13);">Espresso-$2.50</h3>
+                 <button onclick="addtocart()" style="height: 40px;width: 230px;background-color:rgb(69, 13, 13);position: relative;left: 50px;top: 10px;color: beige;">Add to Cart</button>
+            </div>
+             <div class="col-lg-6 mx-4 my-3 " id="card" data-name="Cappucino">
+                 <img src="./images/cappucino.avif" alt="espresso" height="270px"width="330px" style="padding: 30px;">
+                 <h3 style="text-align: center;font-size: 30px;font-weight: bold;color: rgb(69, 13, 13);">Cappucino-$4.00</h3>
+                 <button onclick="addtocart()" style="height: 40px;width: 230px;background-color:rgb(69, 13, 13);position: relative;left: 50px;top: 10px;color: beige;">Add to Cart</button>
+            </div>
+             <div class="col-lg-6 mx-4 my-3 " id="card" data-name="Mocha">
+                 <img src="./images/mocha.avif" alt="espresso" height="270px"width="330px" style="padding: 30px;">
+                 <h3 style="text-align: center;font-size: 30px;font-weight: bold;color: rgb(69, 13, 13);">Mocha-$4.50</h3>
+                 <button onclick="addtocart()" style="height: 40px;width: 230px;background-color:rgb(69, 13, 13);position: relative;left: 50px;top: 10px;color: beige;">Add to Cart</button>
+            </div>
+            <div class="col-lg-6 mx-4 my-3" id="card"  data-name="Cold Coffee">
+                 <img src="./images/cold coffee.avif" alt="espresso" height="270px"width="330px" style="padding: 30px;">
+                 <h3 style="text-align: center;font-size: 30px;font-weight: bold;color: rgb(69, 13, 13);">Cold Coffee-$3.50</h3>
+                 <button onclick="addtocart()" style="height: 40px;width: 230px;background-color:rgb(69, 13, 13);position: relative;left: 50px;top: 10px;color: beige;">Add to Cart</button>
+            </div>
+            <div class="col-lg-6 mx-4 my-3" id="card"  data-name="Black coffee">
+                 <img src="./images/black coffee.jpg" alt="espresso" height="270px"width="330px" style="padding: 30px;">
+                 <h3 style="text-align: center;font-size: 30px;font-weight: bold;color: rgb(69, 13, 13);">Black Coffee-$4.00</h3>
+                 <button onclick="addtocart()" style="height: 40px;width: 230px;background-color:rgb(69, 13, 13);position: relative;left: 50px;top: 10px;color: beige;">Add to Cart</button>
+            </div>
+             
+        </div>
+        </div>
+</section>
+
+</body>
+<script src="menu.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</html>

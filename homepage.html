@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="homepage.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  
+</head>
+<body>
+    <section id="linkbar">
+        <div class="navibar">
+            <a href="homepage.html" id="a">Home</a>
+            <a href="./menu.html" id="a">Menu</a>
+            <a href="./contact.html" id="a">Contact</a>
+            <a href="" id="a" onclick="logout()">Logout</a>
+            <button id="btn" onclick="logout()">Logout</button>
+        </div>
+    </section>
+    <section id="heropart" style="background: url(./images/heroo.jpg); width: 100%;
+    height: 90vh;background-repeat: no-repeat;background-size: cover;">
+         <h2 style="color:burlywood; position: relative;top: 90px;left: 400px;font-size: 30px;">Welcome, Narmatha!</h1>
+         <h1 style="color:burlywood; position: relative;top: 130px;left: 400px;font-size: 60px;">Enjoy the Best Coffee <br> in Town.</h1>
+        <p style="color:burlywood; position: relative;top: 180px;left: 400px;font-size: 25px;">Discover your favorite coffee..made with love. </p>
+         <button  style="height: 40px;width:120px ;background-color:burlywood;color: beige;font-size: 15px;border-radius: 10px;position: absolute;bottom: 140px;left: 480px;">Order now</button>
+         <button onclick="viewmenu()" style="height: 40px;width:120px ;background-color:rgb(185, 85, 49);color: beige;font-size: 15px;border-radius: 10px;position: absolute;bottom: 140px;right: 700px;">View Menu</button>
+    </section>
+    <section id="container" >
+        <div class="row">
+            <div class="col-md-4">
+                <img src="./images/bean.webp" alt="bean" style="height: 100px;width: 100px;position: relative;top: 35px;left: 270px;border-radius: 50%;">
+                 <h2 style="color:rgb(69, 13, 13);padding-top: 40px;padding-left: 230px;">Fresh Beans</h2>    
+            </div>
+            <div class="col-md-4">
+                <img src="./images/fast delivery.webp" alt="img" style="height: 100px;width: 100px;border-radius: 50%;position: relative;left: 200px;top:35px;">
+                 <br><h2 style="color:rgb(69, 13, 13);padding-top: 40px;padding-left: 170px;">Fast delivery</h2>
+            </div>
+            <div class="col-md-4">
+                <img src="./images/thumbs-up.avif" alt="img" style="height: 100px;width: 100px;border-radius: 50%;position: relative;left: 120px;top:35px;" >
+            <h2  style="color:rgb(69, 13, 13);padding-top: 40px;padding-left: 100px;">Best Quality</h2>
+            </div>
+            </div>
+    </section>
+    <section id="footer">
+        </section>
+
+    
+</body>
+<script src="homepage.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</html>

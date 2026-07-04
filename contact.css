@@ -1,0 +1,92 @@
+.navibar{
+    height: 70px;
+    width: 100%;
+    background-color:rgb(81, 26, 26);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    font-size: 20px;
+    color:bisque;
+    font-weight: bold;
+    text-decoration: none;
+    font-family: Calibri, ;
+}
+#a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+#btn{
+    background-color:rgb(81, 26, 26) ;
+    color: beige;
+    font-size: 15px;
+    height: 40px;
+    width: 110px;
+    border-radius: 10px;
+    position: relative;
+    left: 170px;
+}
+.top{
+    height: 350px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: -20px;
+}
+.contactinfo{
+    height: 600px;
+    width: 100%;
+    background-color:bisque;
+}
+#card{
+    height: 480px;
+    width: 750px;
+    border: 1px solid maroon;
+    border-radius: 9px;
+    box-shadow: 0 0 2px 0.2px rgb(150, 46, 46);
+
+}
+input{
+    height: 8px;
+    width: 550px;
+    padding: 20px;
+    border-color: brown;
+    border-radius: 10px;
+    text-decoration: none;
+}
+textarea{
+    width:550px ;
+    height: 70px;
+    border-radius: 10px;
+}
+button{
+    height:40px ;
+    width: 550px;
+    background-color: rgb(93, 26, 26);
+    color: white;
+    border-radius: 10px;
+    
+}
+#card1{
+        height: 480px;
+        width: 400px;
+        border: 1px solid brown;
+        border-radius: 10px;box-shadow: 0 0 2px 0.2px rgb(150, 46, 46);
+}
+.footer{
+    background-image: url(./images/1000015307.jpg);
+    height: 200px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.i{
+    color: black;
+    z-index: 2;
+}

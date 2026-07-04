@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.loginwindow{
+    /* background:linear-gradient(65deg,rgb(193, 102, 102),rgb(81, 35, 35)); */
+    background: url(./images/heroo.jpg);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.card{
+    margin: auto;
+    position: relative;
+    top: 120px;
+    height: 500px;
+    width: 450px;
+    border-radius: 10px;
+    background-color:white; 
+    box-shadow:  0 8px 16px 0 (0,0,0,0.5);
+}
+label{
+    font-size:20px ;
+    position: relative;
+    top: 50px;
+    left: 30px;
+}
+input{
+    width: 380px;
+    height: 38px;
+    position: relative;
+    left: 30px;
+    top: 40px;
+    border-radius: 10px;
+}
+.btn-submit{
+    height:38px ;
+    width:380px ;
+    position: relative;
+    left:30px ;
+    top: 70px;
+    background-color: rgb(69, 15, 15);
+    color: white;
+    border-radius: 10px;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+     <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+     <section id="linkbar">
+        <div class="navibar">
+            <a href="homepage.html" id="a">Home</a>
+            <a href="./menu.html" id="a">Menu</a>
+            <a href="" id="a">Contact</a>
+            <a href="" id="a" onclick="logout()">Logout</a>
+            <button id="btn" onclick="logout()">Logout</button>
+        </div>
+    </section>
+    <section class="top" style="background-image: url(./images/contactheader.jpg);height: 230px;">
+    <h1 style="color: rgb(41, 15, 15); position: relative;top: 55px;left: 900px;font-size: 60px;">Contact Us</h1>
+    </section>
+    <section class="contactinfo">
+        <section class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-4 my-5" id="card">
+                    <h2 style="color:rgb(69, 13, 13) ;padding: 10px;font-family: 'Times New Roman', Times, serif;font-weight: bold;">Get In Touch</h2>
+                <h4 style="color:rgb(69, 13, 13) ;padding: 9px;font-family: 'Times New Roman', Times, serif;font-weight: bold;">Have a question or just want to reach out? Send us a message</h4>
+                <input type="text" placeholder="Your Name" required><br>
+                <br><input type="email" placeholder="Your Email" required><br>
+                <br><textarea  placeholder="Type your message" required></textarea><br><br>
+                <button type="submit" onclick="msgfunction()" >Send Message</button><br><br>
+                <h3 id="msg" style="color:rgb(69, 13, 13) ;padding-bottom: 5px; padding-left: 40px;font-family: 'Times New Roman', Times, serif;font-weight: bold;" ></h3>
+                </div>
+                <div class="col-lg-4 mx-5 my-5" id="card1">
+                    <h2 style="color:rgb(69, 13, 13) ;padding: 10px;font-family: 'Times New Roman', Times, serif;font-weight: bold;" >Contact Information</h2><br>
+                    <i class="bi bi-geo-alt" style="position: relative;color: rgb(69, 13, 13);font-size: 20px;"> <span style="color:rgb(69, 13, 13);font-family: 'Times New Roman', Times, serif;font-weight: bold;padding-left:20px ;">123 Coffee St,Brew city,CA 12345</span></i><br>
+                    <br><i class="bi bi-envelope" style="color: rgb(69, 13, 13);font-size: 20px;"> <span style="color:rgb(69, 13, 13);font-family: 'Times New Roman', Times, serif;font-weight: bold;padding-left: 20px;"> narmscoffeeshop.com</span></i><br>
+                    <br><i class="bi bi-telephone" style="color: rgb(69, 13, 13);font-size: 20px;"><span style="color:rgb(69, 13, 13);font-family: 'Times New Roman', Times, serif;font-weight: bold;padding-left: 20px;">(88)255-17148</span></i><br><br>
+                <hr style="height: 2px;color:rgb(69, 13, 13) ;">
+                <i class="bi bi-clock" style="color: rgb(69, 13, 13);font-size: 20px;"> <span style="color:rgb(69, 13, 13) ;padding: 10px;font-weight: bold;font-family:'Times New Roman', Times, serif;font-size: 25px;" >Opening hours</span></i><br>
+                <h5 style="color:rgb(69, 13, 13);font-family: 'Times New Roman', Times, serif;font-weight: bold;padding-left:40px ;padding-top: 20px;">Mon - Fri:7:00 AM-6:00 PM</h5><br>
+                <h5 style="color:rgb(69, 13, 13);font-family: 'Times New Roman', Times, serif;font-weight: bold;padding-left:40px ;font-size: 20px;">Sat - Sun:8:00 AM-4:00 PM </h5>
+            </div>
+            </div>
+        </section>
+    </section>   
+    <section class="footer">
+    <h3 style="color:rgb(31, 10, 10);text-align: center;padding-top: 50px;"><span><i class="bi bi-c-circle"style="font-size:20px;font-weight:bold;"></i></span> 2026 Coffee Shop | All Rights Reserved.</h3>
+    <i class="bi bi-facebook" style="position: relative;color:rgb(31, 10, 10);font-size: 25px;padding-left: 700px;"></i>
+    <i class="bi bi-twitter" style="position: relative;color:rgb(31, 10, 10);font-size: 25px;padding: 15px;"></i>
+    <i class="bi bi-instagram" style="position: relative;color:rgb(31, 10, 10);font-size: 25px;"></i>
+    </section> 
+</body>
+<script src="contact.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</html>
